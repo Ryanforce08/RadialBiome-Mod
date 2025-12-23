@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:the_nether",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:nether",
+    "biome_source": {
+      "type": "radialbiome:radial",
+      "blend_strength": 0.15,
+      "center": {
+        "biome": "minecraft:nether_wastes",
+        "radius": 20
+      },
+      "slices": [
+        { "biome": "minecraft:soul_sand_valley", "angle": 51.0 },
+        { "biome": "minecraft:crimson_forest", "angle": 51.0 },
+        { "biome": "minecraft:warped_forest", "angle": 51.0 },
+        { "biome": "minecraft:warped_forest", "angle": 51.0 },
+        { "biome": "minecraft:warped_forest", "angle": 51.0 },
+        { "biome": "minecraft:basalt_deltas", "angle": 51.0 },
+        { "biome": "minecraft:nether_wastes", "angle": 51.0 },
+        { "biome": "minecraft:nether_wastes", "angle": 3.0 }
+      ]
+    }
+  }
+}

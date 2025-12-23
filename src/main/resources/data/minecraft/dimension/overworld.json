@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "radialbiome:radial",
+      "blend_strength": 0.15,
+      "center": {
+        "center_x": 0,
+        "center_z": 0,
+        "radius": 100,
+        "biome": "minecraft:plains",
+        "river_width": 16,
+        "river_biome": "minecraft:river",
+        "river_depth": 4,
+        "bank_width": 8,
+        "erode_river_banks": true
+      },
+      "slices": [
+        { "biome": "minecraft:taiga", "angle": 45.0 },
+        { "biome": "minecraft:mushroom_fields", "angle": 45.0 },
+        { "biome": "minecraft:mangrove_swamp", "angle": 45.0 },
+        { "biome": "minecraft:savanna", "angle": 45.0 },
+        { "biome": "minecraft:snowy_plains", "angle": 45.0 },
+        { "biome": "minecraft:dark_forest", "angle": 45.0 },
+        { "biome": "minecraft:desert", "angle": 45.0 },
+        { "biome": "minecraft:stony_shore", "angle": 42.0 },
+        { "biome": "minecraft:cherry_grove", "angle": 3.0 }
+
+      ],
+      "preserve_oceans": true,
+      "preserve_rivers": true,
+      "fallback_source": {
+        "preset": "minecraft:overworld"
+      }
+    }
+  }
+}
